@@ -1,4 +1,4 @@
-커밋 컨벤션은 다음과 같이 한다.
+## Haemoo API Commit Convention
 
 * feat: 새로운 기능 추가
 
