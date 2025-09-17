@@ -2,4 +2,4 @@
 ## Convention
 - [Branch](https://github.com/Den-s-Tango/Haemoo-API-Server/wiki/Branch-Convention)
 - [Commit](https://github.com/Den-s-Tango/Haemoo-API-Server/wiki/Commit-Convention)
-- [Code]()
+- [Code](https://github.com/Den-s-Tango/Haemoo-API-Server/wiki/Code-Convention)
